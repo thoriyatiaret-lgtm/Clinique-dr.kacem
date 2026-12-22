@@ -1,0 +1,6 @@
+{
+  "name": "Velvet Dental Clinic — Dr. Kacem Boubakeur",
+  "description": "Luxury dental clinic website and interactive clinical management demonstration branded for Dr. Kacem Boubakeur in Tiaret, Algeria.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
